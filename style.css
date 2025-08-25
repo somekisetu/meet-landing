@@ -1,0 +1,479 @@
+:root{
+      /* Colors */
+    --cyan-600: #4D96A9;
+    --cyan-300: #8FE3F9;
+    --purple-600: #855FB1;
+    --purple-300: #D9B8FF;
+    --slate-900: #28283D;
+    --slate-600: #87879D;
+    --white: #FAFAFA;
+     /* Typography */
+     --ff-primary: 'Red Hat Display', sans-serif;
+
+     
+  /* 見出し (H1) 用 */
+     --fw-h1: 900;  /* Black */
+     --fs-h1: 64px;
+     --lh-h1: 110%;
+     --ls-h1: 0px;
+     --ff-h1: var(--ff-primary);
+
+    /*本文用 */
+    --fw-p: 500;
+    --fs-p: 18px;
+    --lh-p: 150%;
+    --ls-p: 0px;
+    --ff-p: var(--ff-primary);
+
+    /* 見出し (H2) 用 （ヘッダーでも使用）*/
+    --fw-h2: 900;
+    --fs-h2: 40px;
+    --lh-h2: 110%;
+    --ls-h2: 0px;
+    --ff-h2: var(--ff-primary);
+
+    /* H2ラベル用（付属） */
+    --fw-label: 900;
+    --fs-label: 16px;
+    --lh-label: 110%;
+    --ls-label: 4px;
+    --ff-label: var(--ff-primary);
+
+    /* H2説明文用 （ヘッダーでも使用）*/
+    --fw-h2-desc: 500;
+    --fs-h2-desc: 18px;
+    --lh-h2-desc: 150%;
+    --ls-h2-desc: 0px;
+    --ff-h2-desc: var(--ff-primary);
+
+    /* ヘッダー全体 */
+    --header-width: 1440px;
+    --header-height: 108px;
+    --header-padding-x: 80px;
+    --header-padding-y: 80px;
+
+    /* ロゴ */
+    --logo-width: 118px;
+    --logo-height: 28px;
+    /* ヘッダー中央下にロゴ配置 */
+
+    /* Hero section */
+    --hero-section-width: 1440px;
+    --hero-section-height: 488px;
+    --hero-section-padding-x: 64px;
+    --hero-section-padding-y: 80px;
+
+    /* Hero ボタン（子要素 左） */
+    --hero-button-left-width: 193px;
+    --hero-button-left-height: 56px;
+    /* Hero ボタン（子要素 右） */
+    --hero-button-right-width: 161px;
+    --hero-button-right-height: 56px;    
+    
+    /* Hero section 左の画像*/
+    --hero-left-width: 394px;
+    --hero-left-height: 303px;
+    --hero-left-margin-top: 64px;
+    --hero-left-margin-bottom: 121px;
+    --hero-left-margin-left: 26px;
+        /* Hero section 右の画像*/
+    --hero-right-width: 394px;
+    --hero-right-height: 303px;
+    --hero-right-margin-top: 121px;
+    --hero-right-margin-bottom: 64px;
+    --hero-right-margin-right: 26px;
+    /* 外枠（親要素） */
+    --main1-width: 1440px;
+    --main1-height: 883px;
+
+    /* 外枠の内側余白（padding） */
+    --main1-padding-top: 56px;
+    --main1-padding-bottom: 72px;
+    --main1-padding-left: 160px;
+    --main1-padding-right: 160px;
+
+    /* 内側コンテンツ領域（paddingを引いたサイズ） */
+    --main1-inner-width: 1120px; /* 1440 - 160 - 160 */
+    --main1-inner-height: 755px; /* 883 - 56 - 72 */
+    --main1-gallery-padding-top: 200px;
+    --main1-gallery-padding-bottom: 299px ;
+   
+
+    /* Main section 1 - Gallery(2x2) */
+    --main1-gallery-width: 1120px;
+    --main1-gallery-height: 256px;
+
+    /* ギャラリーの外側余白 */
+    --main1-gallery-margin-top: 200px;
+    --main1-gallery-margin-bottom: 299px;
+
+    /* ギャラリーと見出しの間隔 */
+    --main1-gallery-to-title-gap: 64px;
+
+    /* テキストブロック左右余白 */
+    --main1-text-padding-left: 288px;
+    --main1-text-padding-right: 288px;
+    /* 見出しと本文の間隔 */
+    --main1-heading-to-paragraph-gap: 32px;
+    /* Footer（親要素） */
+    --footer-width: 1440px;
+    --footer-height: 420px;
+    --padding-top: 108px;
+    --footer-padding-bottom: 0px;
+
+    /* Footer textbox（親要素） */
+    --footer--textbox-width: 1120px;
+    --footer--textbox--height: 88px;
+    --footer--textbox-padding-top:112px;
+    --footer-textbox--padding-bottom: 112px;
+    --footer-textbox--padding-left: 160px;
+    --footer-textbox--padding-right: 160px;
+
+    /* Footer 見出しボックス（子要素） */
+    --footer--heading-width: 445px;    /* 見出しボックスの幅 */
+    --footer--heading-height: 88px;    /* 見出しボックスの高さ */
+
+    
+    /* Footer 本文ボックス（子要素） */
+    --footer--body-width: 355px;
+    --footer--body-height: 81px;
+    /* Footer ボタン（子要素） */
+    --footer--button-width: 256px;
+    --footer--button-height: 56px;
+
+    /* Footer テキストとテキストの間（親要素） */
+    --footer--text-to-text-margin-right: 32px;
+    /* Footer テキストとボタンの間（親要素） */
+    --footer--text-to-button-margin-right: 32px;
+
+    /* step-indicator */
+    --step-indicator-width: 56px;
+    --step-indicator-height: 136px;
+
+    /* Buttons (refined) */
+    --btn-height: 56px;              /* DECISION: unify height */
+    --btn-hero-left-width: 193px;
+    --btn-hero-right-width: 161px;
+    --btn-footer-width: 256px;
+
+    
+}
+
+.site-header{
+width: 1440px;
+height: 108px;
+display: flex; justify-content: center; align-items: flex-end;
+margin: 0 auto; 
+}
+.logo img{
+width: 118px;
+height: 28px;
+}
+.hero-section{
+  max-width: 1440px;   /* Figmaの中身の幅 */
+  height: 488px;       /* Figmaの高さ */
+  margin: 0 auto;      /* 真ん中寄せ */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 中央ぞろえ */
+  justify-content: center;
+  gap: 32px;           /* Figmaで見えたAuto layoutのGap */
+  text-align: center;
+  position: relative;
+}
+.hero-content h1 {
+  position: absolute;
+  top: 21px;       /* ヘッダーからの余白 */
+  left: 50%;       /* 水平方向中央 */
+  transform: translateX(-50%); /* 真ん中に揃える */
+    font-family: 'Red Hat Display', sans-serif;
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 110%;
+  color: #28283d;
+}
+.hero-content{
+  max-width: 448px;   /* Figmaの青枠サイズ */
+  margin: 0 auto;     /* 中央寄せ */
+  text-align: center;
+}
+
+.hero-content p{
+    top: 325px;
+    position: absolute;
+      left: 50%;       /* 水平方向中央 */
+  transform: translateX(-50%); /* 真ん中に揃える */
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  color: #87879D;
+}
+.btn-wrapper{
+    position: absolute;
+    top: 411px;
+      display: flex;       /* 横並び */
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  left: 50%; 
+  transform: translateX(-50%);
+}
+
+.btn-wrapper .btn--left{
+  display: inline-flex;
+  width: 193px;
+  height: 56px;
+  color: white;
+  background-color: #4D96A9;
+  text-decoration: none;
+  flex: 0 0 193px;
+  font-size: 16px;
+  justify-content: center;   /* 横中央 */
+  align-items: center; 
+  border-radius: 29px;
+}
+.btn-wrapper .btn--right{
+  width: 161px;
+  height: 56px;
+  background-color: #855FB1;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 29px;
+  justify-content: center;   /* 横中央 */
+  align-items: center;
+  display: inline-flex;
+}
+
+.hero-image{
+ gap: 32px;
+ display: flex; 
+}
+
+.hero-image-left{
+  position: absolute;
+  width: 394px;
+  height: 303px;
+  top: 64px;
+  left: -26px;
+}
+.btn--left span{
+  color: #8FE3F9;
+
+}
+.hero-image-right{
+  position: absolute;
+  width: 394px;
+  height: 303px;
+  top: 121px;
+  right: -26px;
+}
+
+.step-indicator {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 96px;             /* 線＋丸の全体高さ（調整可） */
+  width: 48px;  
+}
+.step-box{
+  position: absolute;
+  width: 56px;
+  height: 136px;
+  top: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: flex-end;
+  left: 50%;
+}
+
+.step-indicator span {
+
+  width: 48px;
+  height: 48px;
+  border: 1px solid #ccc;
+  border-radius: 50%;   /* 丸 */
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+}
+.step-box::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;              /* ← 丸の“上端”から出す */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;                /* 線の太さ */
+  height: 50px;              /* 線の長さ（調整してね） */
+  background: #c7c9d1;
+}
+
+
+.gallery-section{
+  width: 1440px;
+  height: 883px;
+  position: relative;
+  margin: 0 auto;
+}
+.gallery-container{
+  width: 1120px;
+  height: 755px;
+  margin: 0 auto;
+}
+.gallery-img{
+  position: absolute;
+  top: 256px;
+  left: 160px;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+.gallery-image{
+  width: 256px;
+  height: 256px;
+  object-fit: cover;
+}
+.text-box{
+  width: 544px;
+  height: 235px;
+  position: absolute;
+  top: 576px;
+  left: 448px;
+  text-align: center;
+}
+.section-label{
+font-family: 'Red Hat Display', sans-serif;
+font-weight: 900;
+font-size: 16px;
+line-height: 110%;
+color: #4D96A9;
+margin: 0;
+}
+.text-wrapper{
+  width: 445px;
+  height: 122px;
+  top: 576px;
+  left: 497.5px;
+  text-align: center;
+  margin: 0 auto; 
+}
+.section-title{
+  font-family: 'Red Hat Display', sans-serif;
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 110%;
+  color: #28283D;;
+  margin-bottom: 113px;
+}
+.section-desc{
+  font-family: 'Red Hat Display', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  color: #87879D;
+  margin-top: 32px;
+}
+.site-footer{
+  width: 1440px;
+  height: 420px;
+  position: relative;
+  margin: 0 auto;
+}
+.footer-container{
+  position: absolute;
+  width: 1440px;
+  height: 320px;
+  top: 108px;
+    background-image: linear-gradient(rgba(77,150,169,0.8), rgba(77,150,169,0.8)),
+                    url("assets/desktop/image-footer.jpg");
+  background-size: cover;       /* 要素を埋め尽くすように拡大/縮小 */
+  background-position: center;  /* 中央に寄せる */
+  background-repeat: no-repeat; 
+  display: flex; 
+  align-items: center;      /* ← 縦方向を真ん中に */
+  justify-content: center;
+}
+.step-box2 {
+  position: absolute;
+  top: -24px;              /* 丸をフッターにかぶせる用。数字は調整 */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 136px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 10;
+}
+
+.step-box2::before {
+  content: "";
+  position: absolute;
+  bottom: 48px;            /* 丸の直径ぶん上に線を伸ばす */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 88px;            /* 線の長さ（調整可） */
+  background: #c7c9d1;
+  margin-bottom: -14px
+}
+
+.step-indicator02 {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  margin-bottom: -15px;
+}
+.footer-text-wrapper{
+  width: 1120px;
+  height: 88px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  gap: 32px;
+}
+.footer-title{
+  font-family: 'Red Hat Display', sans-serif;
+  color: white;
+  width: 445px;
+  height: 88px;
+  font-weight: 900px;
+  font-size: 40px;
+  line-height: 110%;
+  margin: 0; 
+}
+.footer-desc{
+  margin: 0;  
+  width: 355px;
+  height: 81px;
+  font-family: 'Red Hat Display', sans-serif;
+  color: white;
+  font-weight: 500px;
+  font-size: 18px;
+  line-height: 150%;
+}
+.footer-btn{
+  width: 256px;
+  height: 56px;
+  display: flex;
+  justify-content: flex-end;
+}
+.btn--footer{
+  margin: 0;  
+  width: 193px;
+  height: 56px;
+  background-color: #855FB1;
+  color: white;
+  text-decoration: none;
+  justify-content: center;   /* 横中央 */
+  align-items: center; 
+  border-radius: 29px;
+  display: inline-flex;
+}
